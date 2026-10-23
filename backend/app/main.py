@@ -22,6 +22,8 @@ from app.modules.requirements.router import router as client_inputs_router
 from app.modules.standalone.router import router as standalone_router
 
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title=settings.app_name,
     version="0.1.0",
